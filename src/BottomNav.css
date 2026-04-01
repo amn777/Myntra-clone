@@ -1,0 +1,48 @@
+.bottom-nav {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: var(--bottom-nav-height);
+    display: flex;
+    background: rgba(255, 255, 255, 0.94);
+    border-top: 1px solid var(--border);
+    z-index: 120;
+  }
+
+  .bn-item {
+    flex: 1;
+    border: none;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    color: var(--muted);
+  }
+
+  .bn-item.active {
+    color: var(--pink);
+  }
+
+  .bn-icon svg {
+    width: 19px;
+    height: 19px;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .bn-label {
+    font-size: 0.68rem;
+    font-weight: 600;
+  }
+}

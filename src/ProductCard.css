@@ -1,0 +1,148 @@
+.product-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(18, 25, 38, 0.06);
+}
+
+.product-img {
+  height: 260px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-emoji {
+  font-size: 4.5rem;
+  line-height: 1;
+}
+
+.discount-badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: var(--warning);
+  color: #fff;
+  border-radius: 999px;
+  padding: 5px 10px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.wishlist-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 38px;
+  height: 38px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wishlist-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: #8b92a5;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.wishlist-btn.liked svg {
+  stroke: var(--pink);
+  fill: var(--pink);
+}
+
+.product-info {
+  padding: 16px 16px 18px;
+}
+
+.brand-name {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.product-desc {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 10px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.price-current {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.price-old {
+  color: #a3a9b7;
+  text-decoration: line-through;
+}
+
+.price-off {
+  margin-bottom: 10px;
+  color: var(--success);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rating-pill {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.rating-pill.good {
+  background: #e6f7ee;
+  color: var(--success);
+}
+
+.rating-count {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 767px) {
+  .product-card {
+    border-radius: 16px;
+  }
+
+  .product-img {
+    height: 200px;
+  }
+
+  .product-emoji {
+    font-size: 3.8rem;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+}

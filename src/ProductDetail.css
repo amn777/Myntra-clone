@@ -1,0 +1,288 @@
+.product-detail {
+  position: relative;
+  padding: 28px;
+}
+
+.back-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.back-btn svg {
+  width: 20px;
+  height: 20px;
+  stroke: var(--navy);
+  fill: none;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.product-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 460px) minmax(0, 1fr);
+  gap: 28px;
+}
+
+.detail-img {
+  min-height: 520px;
+  border-radius: 28px;
+  position: sticky;
+  top: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail-emoji {
+  font-size: 8rem;
+}
+
+.discount-badge-lg {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  background: var(--warning);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.detail-wishlist {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detail-wishlist svg,
+.wish-cta svg,
+.add-cta svg,
+.delivery-info svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.detail-wishlist svg {
+  stroke: #80879a;
+}
+
+.detail-wishlist.liked svg {
+  stroke: var(--pink);
+  fill: var(--pink);
+}
+
+.detail-info {
+  border: 1px solid var(--border);
+  border-radius: 28px;
+  background: #fff;
+  padding: 28px;
+}
+
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 6px;
+}
+
+.detail-brand {
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.detail-desc {
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.detail-rating {
+  height: fit-content;
+  padding: 8px 12px;
+  border-radius: 999px;
+  background: var(--surface-muted);
+  font-weight: 700;
+}
+
+.detail-rating.good {
+  background: #e6f7ee;
+  color: var(--success);
+}
+
+.detail-rating-sub,
+.savings-text {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.detail-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.detail-price {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.detail-old {
+  color: #a3a9b7;
+  text-decoration: line-through;
+}
+
+.detail-off {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.selector-section {
+  margin-bottom: 22px;
+}
+
+.selector-label {
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.selector-label strong {
+  color: var(--text);
+}
+
+.size-options,
+.color-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.size-btn,
+.color-btn {
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 999px;
+  padding: 10px 14px;
+}
+
+.size-btn.selected,
+.color-btn.selected {
+  border-color: var(--pink);
+  background: var(--pink-light);
+  color: var(--pink);
+  font-weight: 700;
+}
+
+.delivery-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+}
+
+.delivery-info svg {
+  stroke: var(--success);
+  flex-shrink: 0;
+}
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.wish-cta,
+.add-cta {
+  border-radius: 18px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 700;
+}
+
+.wish-cta {
+  flex: 1;
+  border: 1px solid var(--pink);
+  background: #fff;
+  color: var(--pink);
+}
+
+.wish-cta svg {
+  stroke: var(--pink);
+}
+
+.add-cta {
+  flex: 1.4;
+  border: none;
+  background: var(--pink);
+  color: #fff;
+}
+
+.add-cta svg {
+  stroke: #fff;
+}
+
+.not-found {
+  padding: 80px 24px;
+  text-align: center;
+  color: var(--muted);
+}
+
+@media (max-width: 767px) {
+  .product-detail {
+    padding: 16px 16px 92px;
+  }
+
+  .product-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .detail-img {
+    min-height: 320px;
+    position: relative;
+    top: auto;
+    border-radius: 18px;
+  }
+
+  .detail-emoji {
+    font-size: 6rem;
+  }
+
+  .detail-info {
+    padding: 18px 16px;
+    border-radius: 18px;
+  }
+
+  .detail-brand {
+    font-size: 1.3rem;
+  }
+
+  .cta-row {
+    flex-direction: column;
+  }
+}
